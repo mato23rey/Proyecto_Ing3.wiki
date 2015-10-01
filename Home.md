@@ -19,6 +19,11 @@ La herramienta para control de versiones sera Git, GitHub como repositorio, deja
 
 ## JSF
 
+Version JSF a utilizar Mojarra 2.3.0 
+
+[Descarga JSF](http://repo1.maven.org/maven2/org/glassfish/javax.faces/2.3.0-m03/)
+
+Descargar: javax.faces-2.3.0-m03.jar  
 
 ## Prime Faces
 
